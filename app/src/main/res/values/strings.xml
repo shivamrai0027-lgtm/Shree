@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Shree</string>
+    <string name="accessibility_description">Allows Shree to perform phone navigation actions only when the user enables the service and gives voice commands.</string>
+</resources>
